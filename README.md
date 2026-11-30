@@ -38,7 +38,7 @@ src/main/java/ru/mifi/
 
 1.  **Клонируйте репозиторий:**
     `git clone https://github.com/Yadovitiy/link-shortener.git`
-    `cd java-link-shortener`
+    `cd link-shortener`
 
 2.  **Соберите проект:**
     `mvn clean package`
